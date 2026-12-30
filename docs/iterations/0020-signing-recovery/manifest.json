@@ -1,0 +1,10 @@
+{
+  "id": "0020-signing-recovery",
+  "status": "completed",
+  "requirements": ["FB-001", "FB-007", "FB-010", "FB-011", "FB-012"],
+  "decisions": [
+    "docs/decisions/0005-focus-filter.md",
+    "docs/decisions/0007-login-item.md"
+  ],
+  "artifacts": ["plan.md", "tasks.md", "verification.md"]
+}

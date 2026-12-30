@@ -17,7 +17,8 @@
       "docs/iterations/0006-approved-design/verification.md",
       "docs/iterations/0008-menu-bar-response/verification.md",
       "docs/iterations/0015-countdown-and-rest-polish/verification.md",
-      "docs/iterations/0016-menu-bar-alignment/verification.md"
+      "docs/iterations/0016-menu-bar-alignment/verification.md",
+      "docs/iterations/0020-signing-recovery/verification.md"
     ]
   },
   {
@@ -117,7 +118,8 @@
     "verification": [
       "docs/iterations/0004-reminder-app/verification.md",
       "docs/iterations/0006-approved-design/verification.md",
-      "docs/iterations/0007-focus-quiet/verification.md"
+      "docs/iterations/0007-focus-quiet/verification.md",
+      "docs/iterations/0020-signing-recovery/verification.md"
     ],
     "note": "Official one-time DND Focus Filter setup and signed native activation/restart/manual overlap/recovery verified on macOS26.6.2. macOS14 runtime and audible sounds remain user-deferred. Unknown-query and removal variants have no additional native evidence."
   },
@@ -170,7 +172,8 @@
     ],
     "verification": [
       "docs/iterations/0004-reminder-app/verification.md",
-      "docs/iterations/0006-approved-design/verification.md"
+      "docs/iterations/0006-approved-design/verification.md",
+      "docs/iterations/0020-signing-recovery/verification.md"
     ]
   },
   {
@@ -194,14 +197,15 @@
       "docs/iterations/0006-approved-design/verification.md",
       "Packages/FlowBreakCore/Tests/FlowBreakCoreTests/BreakEngineTests.swift",
       "docs/iterations/0015-countdown-and-rest-polish/verification.md",
-      "docs/iterations/0016-menu-bar-alignment/verification.md"
+      "docs/iterations/0016-menu-bar-alignment/verification.md",
+      "docs/iterations/0020-signing-recovery/verification.md"
     ]
   },
   {
     "id": "FB-012",
     "status": "implemented",
     "spec": "docs/specs/product.md",
-    "iteration": "0019-release-acceptance",
+    "iteration": "0020-signing-recovery",
     "implementation": [
       "AGENTS.md",
       "scripts/dev.sh",
@@ -211,14 +215,16 @@
       "scripts/install-xcodegen.sh",
       "scripts/release.sh",
       "scripts/package-dmg.sh",
-      "Packages/FlowBreakCore/Sources/FlowBreakCore/BreakEngine.swift"
+      "Packages/FlowBreakCore/Sources/FlowBreakCore/BreakEngine.swift",
+      "scripts/sign.sh"
     ],
     "verification": [
       "docs/iterations/0001-bootstrap/verification.md",
       "docs/iterations/0017-github-releases/verification.md",
       "docs/iterations/0018-dmg-distribution/verification.md",
-      "docs/iterations/0019-release-acceptance/verification.md"
+      "docs/iterations/0019-release-acceptance/verification.md",
+      "docs/iterations/0020-signing-recovery/verification.md"
     ],
-    "note": "Hosted main and v0.1.0-rc.1 builds, 56 tests, Debug/Release builds, DMG validation, prerelease asset publication and public HTTP downloads verified on macOS15 arm64/Xcode16.4 and local macOS27.2 arm64. Browser and Gatekeeper acceptance boundaries are recorded in iteration0019; signing/notarization is outside current scope."
+    "note": "Hosted main and v0.1.0-rc.1 builds, 56 tests, Debug/Release builds, DMG validation, prerelease asset publication and public HTTP downloads verified on macOS15 arm64/Xcode16.4 and local macOS27.2 arm64. Browser and Gatekeeper acceptance boundaries are recorded in iteration0019; signing/notarization is outside current scope. Local development-signing recovery and installed startup are verified in iteration0020; distribution signing and notarization remain outside this recovery."
   }
 ]
